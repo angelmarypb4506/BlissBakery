@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bliss Bakery Promise</title>
+    <!-- Added Playfair Display Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            /* Updated font-family */
+            font-family: 'Playfair Display', serif;
+            background-color: #fdf6f0;
+        }
+
+        .promise-container {
+            padding: 80px 20px;
+            text-align: center;
+            background: radial-gradient(circle at top right, #fff1f0 20%, transparent 40%),
+                        radial-gradient(circle at bottom left, #fff1f0 15%, transparent 30%);
+        }
+
+        .promise-header h2 {
+            color: #5c3b2e;
+            font-size: 42px;
+            margin-bottom: 10px;
+            font-weight: 700; /* Made slightly bolder for the serif look */
+        }
+
+        .promise-header p {
+            color: #5c3b2e;
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 60px;
+            letter-spacing: 0.5px;
+            font-style: italic; /* Italics look great in Playfair Display */
+        }
+
+        .promise-grid {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .promise-item {
+            flex: 1;
+            min-width: 220px;
+            max-width: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .icon-box {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+        }
+
+        .promise-item h3 {
+            color: #5c3b2e;
+            font-size: 18px;
+            font-weight: 800;
+            margin: 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .promise-item p {
+            color: #5c3b2e;
+            font-size: 16px;
+            line-height: 1.5;
+            margin: 0;
+            font-weight: 400;
+        }
+
+        @media (max-width: 768px) {
+            .promise-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="promise-container">
+        <div class="promise-header">
+            <h2>Our Promise</h2>
+            <p>There’s no secret spell—only honest, hard work!</p>
+        </div>
+
+        <div class="promise-grid">
+            <!-- Delivery -->
+            <div class="promise-item">
+                <div class="icon-box">🚚</div>
+                <h3>ON-TIME DELIVERY</h3>
+                <p>Because no one likes late surprises.</p>
+            </div>
+
+            <!-- Designs -->
+            <div class="promise-item">
+                <div class="icon-box">🎂</div>
+                <h3>500+ DESIGNS</h3>
+                <p>Wishes come in all shapes and sizes.</p>
+            </div>
+
+            <!-- Orders -->
+            <div class="promise-item">
+                <div class="icon-box">🎁</div>
+                <h3>2 CR+ ORDERS</h3>
+                <p>You can close your eyes and trust us.</p>
+            </div>
+
+            <!-- Fresh -->
+            <div class="promise-item">
+                <div class="icon-box">🍰</div>
+                <h3>BAKED FRESH</h3>
+                <p>Spreading smiles, one slice at a time.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

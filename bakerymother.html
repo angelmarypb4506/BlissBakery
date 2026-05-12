@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mothers Day Cakes | Bliss Bakery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(135deg, #fdf6f0, #f7ede5);
+            --text-main: #5c3b2e;
+            --accent-red:#3c280d;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: var(--bg-gradient);
+            color: var(--text-main);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-red);
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 1024px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .product-grid { grid-template-columns: 1fr; } }
+
+        /* Cake Card Styling */
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .image-container {
+            position: relative;
+            width: 100%;
+            padding-top: 100%; /* Square aspect ratio */
+        }
+
+        .image-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .veg-icon {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 18px;
+            height: 18px;
+            border: 1px solid #2d8a2d;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2;
+        }
+
+        .veg-icon::after {
+            content: "";
+            width: 8px;
+            height: 8px;
+            background: #2d8a2d;
+            border-radius: 50%;
+        }
+
+        .best-seller-tag {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            background: #ffc107;
+            color: #000;
+            font-size: 10px;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 0 4px 0 0;
+        }
+
+        .card-info {
+            padding: 12px;
+        }
+
+        .card-title {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 8px;
+        }
+
+        .price {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .action-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #3c280d;
+            font-size: 18px;
+            transition: color 0.2s;
+        }
+
+        .action-btn:hover {
+            color: #e63946;
+        }
+
+        .rating-row {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .star { color: #2d8a2d; }
+
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Mothers Day Cakes</h1>
+    </div>
+
+    <div class="product-grid">
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="cakemom.webp" alt="Cake">
+                <span class="best-seller-tag">Best Seller</span>
+            </div>
+            <div class="card-info">
+                <div class="card-title">Butterscotch Cake With Love U Mom</div>
+                <div class="price-row">
+                    <span class="price">₹549</span>
+                    <button class="action-btn" onclick="addToCart('Butterscotch Cake With Love U Mom', 549, 'cakemom.webp')">
+                    
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">4.9 <span class="star">★</span
+                    > (27 Reviews)</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="lilac.webp" alt="Cake">
+            </div>
+            <div class="card-info">
+                <div class="card-title">Lilac Hues Cake For Maa</div>
+                <div class="price-row">
+                    <span class="price">₹1189</span>
+                    <button class="action-btn" onclick="addToCart('Lilac Hues Cake For Maa', 1189, 'lilac.webp')">
+                    
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">5 <span class="star">★</span> (1 Review)</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="floral halo.webp" alt="Cake">
+            </div>
+            <div class="card-info">
+                <div class="card-title">Floral Halo Cake With Love Mom</div>
+                <div class="price-row">
+                    <span class="price">₹749</span>
+                    <button class="action-btn" onclick="addToCart('Floral Halo Cake With Love Mom', 749, 'floral halo.webp')">
+                    
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">4.8 <span class="star">★</span> (15 Reviews)</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="rasmalai.webp" alt="Cake">
+            </div>
+            <div class="card-info">
+                <div class="card-title">Rasmalai Cake With Love U Mom</div>
+                <div class="price-row">
+                    <span class="price">₹689</span>
+                    <button class="action-btn" onclick="addToCart('Rasmalai Cake With Love U Mom', 689, 'rasmalai.webp')">
+                    
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">4.9 <span class="star">★</span> (9 Reviews)</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="chocolaty.webp" alt="Cake">
+                <span class="best-seller-tag">Best Seller</span>
+            </div>
+            <div class="card-info">
+                <div class="card-title">Mothers Day Chocolate Truffle Cake</div>
+                <div class="price-row">
+                    <span class="price">₹549</span>
+                    <button class="action-btn" onclick="addToCart('Mothers Day Chocolate Truffle Cake', 549, 'chocolaty.webp')">
+                    
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">5 <span class="star">★</span> (112 Reviews)</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="moments.webp" alt="Cake">
+            </div>
+            <div class="card-info">
+                <div class="card-title">Blooming Moments With Mom Photo</div>
+                <div class="price-row">
+                    <span class="price">₹1289</span>
+                    <button class="action-btn" onclick="addToCart('Blooming Moments With Mom Photo', 1289, 'moments.webp')">
+                    
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">4.7 <span class="star">★</span> (21 Reviews)</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="cheesecake.webp" alt="Cake">
+            </div>
+            <div class="card-info">
+                <div class="card-title">Mango Cheesecake With Love U Mom</div>
+                <div class="price-row">
+                    <span class="price">₹839</span>
+                    <button class="action-btn" onclick="addToCart('Mango Cheesecake With Love U Mom', 839, 'cheesecake.webp')">
+                   
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">4.9 <span class="star">★</span> (42 Reviews)</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="veg-icon"></div>
+            <div class="image-container">
+                <img src="momscupcake.webp" alt="Cupcakes">
+            </div>
+            <div class="card-info">
+                <div class="card-title">Moms Day Cupcake Set Of Six</div>
+                <div class="price-row">
+                    <span class="price">₹689</span>
+                    <button class="action-btn" onclick="addToCart('Moms Day Cupcake Set Of Six', 689, 'momscupcake.webp')">
+                    
+                    <i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="rating-row">4.8 <span class="star">★</span> (33 Reviews)</div>
+            </div>
+        </div>
+    </div>
+<script>
+// This array holds the items globally
+let cart = JSON.parse(localStorage.getItem('bakeryCart')) || [];
+
+function addToCart(name, price, img) {
+    // 1. Add the item to our list
+    cart.push({ name: name, price: price, img: img });
+
+    // 2. Save the list to the browser memory
+    localStorage.setItem('bakeryCart', JSON.stringify(cart));
+
+    // 3. Update the red bubble on the navbar
+    updateNotificationBubble();
+
+    // 4. (Optional) Open the side cart immediately
+    openCart(); 
+    
+    console.log("Added to cart:", name);
+}
+
+function updateNotificationBubble() {
+    const bubble = document.getElementById('cart-count');
+    if (bubble) {
+        bubble.innerText = cart.length;
+        bubble.style.display = cart.length > 0 ? 'flex' : 'none';
+    }
+}
+
+// Run this when the page first opens to show previous items
+document.addEventListener('DOMContentLoaded', updateNotificationBubble);
+</script>
+</body>
+</html>

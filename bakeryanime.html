@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bliss Bakery</title>
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="favicon.png">
+
+<!-- Google Font (Luxury Style) -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Playfair Display', serif;
+}
+
+/* INTRO SCREEN */
+#intro {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #fdf6f0, #f7ede5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 9999;
+}
+
+/* LOGO */
+.intro-logo {
+  width: 110px;
+  opacity: 0;
+  transform: scale(0.6);
+  animation: logoReveal 1.8s ease forwards;
+}
+
+/* NAME */
+.intro-text {
+  margin-top: 20px;
+  font-size: 42px;
+  color: #5c3b2e;
+  letter-spacing: 8px;
+  opacity: 0;
+  animation: textReveal 2s ease forwards;
+  animation-delay: 1s;
+}
+
+/* UNDERLINE */
+.intro-line {
+  width: 0;
+  height: 2px;
+  background: #c8a27c;
+  margin-top: 15px;
+  animation: lineExpand 1.5s ease forwards;
+  animation-delay: 2s;
+}
+
+/* ANIMATIONS */
+@keyframes logoReveal {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes textReveal {
+  to {
+    opacity: 1;
+    letter-spacing: 12px;
+  }
+}
+
+@keyframes lineExpand {
+  to {
+    width: 120px;
+  }
+}
+
+/* FADE OUT */
+.fade-out {
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+/* MAIN WEBSITE */
+#main {
+  display: none;
+  height: 100vh;
+  background: #fffaf5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+#main h1 {
+  font-size: 48px;
+  color: #5c3b2e;
+}
+
+#main p {
+  margin-top: 10px;
+  color: #8a6b5c;
+}
+
+/* MUSIC BUTTON */
+#music-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #5c3b2e;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- INTRO -->
+<div id="intro">
+  <!-- USE YOUR REAL LOGO FILE -->
+  <img src="favicon.png" class="intro-logo">
+  
+  <h1 class="intro-text">BLISS BAKERY</h1>
+  
+  <div class="intro-line"></div>
+</div>
+
+<!-- MAIN SITE -->
+<div id="main">
+  <h1>Welcome to Bliss Bakery</h1>
+  <p>Luxury cakes crafted with elegance 🍰</p>
+</div>
+</script>
+
+</body>
+</html>

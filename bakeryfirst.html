@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bliss Bakery</title>
+
+<link rel="icon" type="image/png" href="favicon.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Playfair Display', serif;
+}
+
+/* THE CLICKABLE OVERLAY */
+/* This makes the entire screen a link to your home page */
+.full-page-link {
+  text-decoration: none;
+  color: inherit;
+  display:block;
+  width:100%;
+  height:100vh;
+  cursor: pointer;
+}
+
+/* INTRO SCREEN */
+#intro {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #fdf6f0, #f7ede5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 9999;
+}
+
+/* LOGO */
+.intro-logo {
+  width: 110px;
+  opacity: 0;
+  transform: scale(0.6);
+  animation: logoReveal 1.2s ease forwards;
+}
+
+/* TEXT */
+.intro-text {
+  font-size: 14px;
+  letter-spacing: 0px;
+  color: #5c3b2e;
+  margin-top: 20px;
+  opacity: 0;
+  animation: textReveal 1.5s ease forwards;
+  animation-delay: 1s;
+}
+
+/* UNDERLINE */
+.intro-line {
+  width: 0;
+  height: 2px;
+  background: #c8a27c;
+  margin-top: 15px;
+  animation: lineExpand 1.5s ease forwards;
+  animation-delay: 2s;
+}
+
+/* ANIMATIONS */
+@keyframes logoReveal {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes textReveal {
+  to {
+    opacity: 1;
+    letter-spacing: 12px;
+  }
+}
+
+@keyframes lineExpand {
+  to {
+    width: 120px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<a href="bakeryhome.html" class="full-page-link">
+    <div id="intro">
+      <img src="favicon.png" alt="Bliss Bakery Logo" class="intro-logo">
+      <div class="intro-text">BLISS BAKERY</div>
+      <div class="intro-line"></div>
+    </div>
+</a>
+
+</body>
+</html>

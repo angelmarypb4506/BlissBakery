@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bliss Bakery | Menu</title>
+    <!-- Google Fonts: Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            /* Updated font-family */
+            font-family: 'Playfair Display', serif;
+        }
+
+        body {
+            /* Requested background gradient */
+            background: linear-gradient(135deg, #fdf6f0, #f7ede5);
+            /* Requested font color */
+            color: #3c280d; 
+            min-height: 100vh;
+            padding: 60px 20px;
+        }
+
+        .menu-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .menu-header h1 {
+            color:#5c3b2e; 
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .menu-header p {
+            font-size: 24px;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        .menu-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .menu-card {
+            flex: 1;
+            min-width: 180px;
+            max-width: 200px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .image-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 1 / 1.2; 
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Decorative stars trail from menu.jpg */
+        .image-container::after {
+            content: "★";
+            position: absolute;
+            top: 15%;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            font-size: 10px;
+            color: rgba(255, 215, 0, 0.7);
+            text-shadow: 15px 5px 0px gold, 35px -2px 0px gold, -25px 8px 0px gold, -45px -3px 0px gold;
+            pointer-events: none;
+        }
+
+        .menu-card h3 {
+            font-size: 16px;
+            font-weight: 800; /* Bold style for category names */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+
+        @media (max-width: 768px) {
+            .menu-grid {
+                gap: 15px;
+            }
+            .menu-card {
+                min-width: 140px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="menu-header">
+        <h1>Menu</h1>
+        <p>What will you wish for?</p>
+    </header>
+
+    <div class="menu-grid">
+        <div class="menu-card">
+            <div class="image-container">
+                <img src="mothers day.jpg" alt="Mothers Day">
+            </div>
+            <h3>Mothers Day<br>Cakes</h3>
+        </div>
+
+        <div class="menu-card">
+            <div class="image-container">
+                <img src="classic.jpg" alt="Classic">
+            </div>
+            <h3>Classic</h3>
+        </div>
+
+        <div class="menu-card">
+            <div class="image-container">
+                <img src="gourmet.jpg" alt="Gourmet">
+            </div>
+            <h3>Gourmet</h3>
+        </div>
+
+        <div class="menu-card">
+            <div class="image-container">
+                <img src="design.jpg" alt="Designer">
+            </div>
+            <h3>Designer</h3>
+        </div>
+
+        <div class="menu-card">
+            <div class="image-container">
+                <img src="desserts.jpg" alt="Desserts">
+            </div>
+            <h3>Desserts</h3>
+        </div>
+
+        <div class="menu-card">
+            <div class="image-container">
+                <img src="hamper.jpg" alt="Hampers">
+            </div>
+            <h3>Hampers</h3>
+        </div>
+    </div>
+
+</body>
+</html>
